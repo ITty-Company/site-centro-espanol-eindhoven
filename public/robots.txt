@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://centro-espanol-eindhoven.krasnovaanastasiia.workers.dev/sitemap.xml
